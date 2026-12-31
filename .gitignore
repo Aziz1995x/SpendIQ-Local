@@ -1,0 +1,15 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal data files (never commit real financial exports)
+data/
+*.local.json
+*Enriched_Data*.json
+ExpenseLog.csv
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,202 @@
+{
+  "transactions": [
+    {
+      "date": "01-Oct-2026",
+      "description": "House Rent",
+      "merchant": "Property Management",
+      "expense_concept": "Rent",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 12000,
+      "confidence": 0.99,
+      "review_required": "No"
+    },
+    {
+      "date": "05-Oct-2026",
+      "description": "Electricity Bill",
+      "merchant": "Power Utility",
+      "expense_concept": "Electricity",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 1650,
+      "confidence": 0.98,
+      "review_required": "No"
+    },
+    {
+      "date": "05-Oct-2026",
+      "description": "Broadband Fiber Plan",
+      "merchant": "FiberNet",
+      "expense_concept": "Internet",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 999,
+      "confidence": 0.99,
+      "review_required": "No"
+    },
+    {
+      "date": "08-Oct-2026",
+      "description": "Weekly Groceries",
+      "merchant": "FreshMart",
+      "expense_concept": "Groceries",
+      "expense_category": "Groceries",
+      "expense_type": "Essential",
+      "amount": 1420,
+      "confidence": 0.95,
+      "review_required": "No"
+    },
+    {
+      "date": "12-Oct-2026",
+      "description": "Dinner Delivery",
+      "merchant": "City Eats",
+      "expense_concept": "Food delivery",
+      "expense_category": "Food & Dining",
+      "expense_type": "Discretionary",
+      "amount": 480,
+      "confidence": 0.94,
+      "review_required": "No"
+    },
+    {
+      "date": "15-Oct-2026",
+      "description": "Metro Card Recharge",
+      "merchant": "Metro Transit",
+      "expense_concept": "Metro",
+      "expense_category": "Transport",
+      "expense_type": "Essential",
+      "amount": 500,
+      "confidence": 0.97,
+      "review_required": "No"
+    },
+    {
+      "date": "18-Oct-2026",
+      "description": "Order Refund",
+      "merchant": "ShopHub",
+      "expense_concept": "Refund",
+      "expense_category": "Shopping",
+      "expense_type": "Refund",
+      "amount": -650,
+      "confidence": 0.92,
+      "review_required": "No"
+    },
+    {
+      "date": "01-Nov-2026",
+      "description": "House Rent",
+      "merchant": "Property Management",
+      "expense_concept": "Rent",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 12000,
+      "confidence": 0.99,
+      "review_required": "No"
+    },
+    {
+      "date": "05-Nov-2026",
+      "description": "Electricity Bill",
+      "merchant": "Power Utility",
+      "expense_concept": "Electricity",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 1520,
+      "confidence": 0.98,
+      "review_required": "No"
+    },
+    {
+      "date": "05-Nov-2026",
+      "description": "Broadband Fiber Plan",
+      "merchant": "FiberNet",
+      "expense_concept": "Internet",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 999,
+      "confidence": 0.99,
+      "review_required": "No"
+    },
+    {
+      "date": "10-Nov-2026",
+      "description": "Pharmacy Medicines",
+      "merchant": "City Pharmacy",
+      "expense_concept": "Medicines",
+      "expense_category": "Health",
+      "expense_type": "Essential",
+      "amount": 640,
+      "confidence": 0.91,
+      "review_required": "No"
+    },
+    {
+      "date": "14-Nov-2026",
+      "description": "Coffee and Snacks",
+      "merchant": "Corner Cafe",
+      "expense_concept": "Coffee",
+      "expense_category": "Food & Dining",
+      "expense_type": "Discretionary",
+      "amount": 260,
+      "confidence": 0.65,
+      "review_required": "Yes"
+    },
+    {
+      "date": "22-Nov-2026",
+      "description": "Running Shoes",
+      "merchant": "StyleStore",
+      "expense_concept": "Footwear",
+      "expense_category": "Shopping",
+      "expense_type": "Discretionary",
+      "amount": 3200,
+      "confidence": 0.96,
+      "review_required": "No"
+    },
+    {
+      "date": "01-Dec-2026",
+      "description": "House Rent",
+      "merchant": "Property Management",
+      "expense_concept": "Rent",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 12000,
+      "confidence": 0.99,
+      "review_required": "No"
+    },
+    {
+      "date": "05-Dec-2026",
+      "description": "Electricity Bill",
+      "merchant": "Power Utility",
+      "expense_concept": "Electricity",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 1480,
+      "confidence": 0.98,
+      "review_required": "No"
+    },
+    {
+      "date": "05-Dec-2026",
+      "description": "Broadband Fiber Plan",
+      "merchant": "FiberNet",
+      "expense_concept": "Internet",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Fixed",
+      "amount": 999,
+      "confidence": 0.99,
+      "review_required": "No"
+    },
+    {
+      "date": "11-Dec-2026",
+      "description": "Monthly Groceries",
+      "merchant": "FreshMart",
+      "expense_concept": "Groceries",
+      "expense_category": "Groceries",
+      "expense_type": "Essential",
+      "amount": 2150,
+      "confidence": 0.96,
+      "review_required": "No"
+    },
+    {
+      "date": "19-Dec-2026",
+      "description": "Card Cashback",
+      "merchant": "Credit Card",
+      "expense_concept": "Cashback",
+      "expense_category": "Rent & Bills",
+      "expense_type": "Cashback",
+      "amount": -150,
+      "confidence": 0.95,
+      "review_required": "No"
+    }
+  ]
+}
