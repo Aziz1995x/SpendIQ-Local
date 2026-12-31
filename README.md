@@ -22,7 +22,7 @@ No subscriptions. No bank logins. No cloud servers. No data harvesting. Just dro
 ## Watch It In Action
 
 <!-- Drag and drop SpendIQ_Demo_Pro_v3.webm (or your H.264 MP4) directly into the GitHub README editor below to generate an inline video player, or use assets/spendiq-demo.gif -->
-https://github.com/user-attachments/assets/YOUR_VIDEO_ASSET_ID
+[SpendIQ_Demo_Pro_v3.webm](https://github.com/user-attachments/assets/5997512f-ee67-4ff3-a6b2-218db02845d1)
 
 *One-tap Apple Shortcut entry → On-device LLM enrichment → Instant SpendIQ Local dashboard & Monte Carlo forecast.*
 
