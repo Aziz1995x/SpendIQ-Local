@@ -1468,13 +1468,16 @@ function sample(){
     ['Shopping','Discretionary',[['Online order','ShopHub','Online shopping',300,7200],['Apparel order','StyleStore','Clothing',500,3400]]],
     ['Health','Essential',[['Pharmacy','City Pharmacy','Medicines',80,950],['Clinic visit','City Clinic','Doctor',400,1200]]],
     ['Entertainment','Discretionary',[['Movie tickets','City Cinema','Movies',380,1300],['Game store','GameStore','Games',99,899]]]];
-  const out=[],now=new Date();
+  const out=[],start=new Date(2026,9,1),end=new Date(2027,11,31);
   const add=(d,desc,mer,con,cat,type,amt,conf)=>out.push({date:pad(d.getDate())+'-'+M[d.getMonth()]+'-'+d.getFullYear(),description:desc,merchant:mer,expense_concept:con,expense_category:cat,expense_type:type,amount:amt,confidence:+conf.toFixed(2),review_required:conf<.7?'Yes':'No'});
-  for(let i=170;i>=0;i--){const d=new Date(now.getFullYear(),now.getMonth(),now.getDate()-i),n=rnd()<.18?0:1+Math.floor(rnd()*(d.getDay()%6===0?4:3));
-    for(let k=0;k<n;k++){const[c,t,items]=pick(C),[desc,mer,con,a,b]=pick(items);add(d,desc,mer,con,c,t,Math.round((a+(b-a)*Math.pow(rnd(),2.2))/5)*5,.55+rnd()*.45)}
-    if(d.getDate()===5){add(d,'Electricity bill','Power Utility','Electricity','Bills','Fixed',1400+Math.round(rnd()*900),.97);add(d,'Broadband','FiberNet','Internet','Bills','Fixed',999,.99)}
+  for(let d=new Date(start);d<=end;d=new Date(d.getFullYear(),d.getMonth(),d.getDate()+1)){const n=rnd()<.18?0:1+Math.floor(rnd()*(d.getDay()%6===0?4:3));
+    for(let k=0;k<n;k++){const[c,t,items]=pick(C),[desc,mer,con,a,b]=pick(items);add(d,desc,mer,con,c,t,Math.round((a+(b-a)*Math.pow(rnd(),2.2))/5)*5,.85+rnd()*.14)}
+    if(d.getDate()===1)add(d,'House Rent','Property Management','Rent','Bills','Fixed',d.getFullYear()===2027&&d.getMonth()>=9?12600:12000,.99);
+    if(d.getDate()===5){const summer=d.getMonth()>=3&&d.getMonth()<=5;add(d,'Electricity bill','Power Utility','Electricity','Bills','Fixed',(summer?1900:1400)+Math.round(rnd()*750),.97);add(d,'Broadband','FiberNet','Internet','Bills','Fixed',999,.99)}
     if(d.getDate()===12)add(d,'Streaming plan','StreamFlix','Streaming','Entertainment','Fixed',199,.98);
     if(d.getDate()===20)add(d,'Mobile plan','Mobile Carrier','Mobile','Bills','Fixed',299,.99);
+    if(d.getFullYear()===2027&&d.getMonth()===2&&d.getDate()===21)add(d,'Vehicle Insurance Premium','SafeDrive Insurance','Insurance','Bills','Fixed',7850,.98);
+    if(d.getFullYear()===2027&&d.getMonth()===7&&d.getDate()===9)add(d,'Amazon Prime Annual','Amazon','Subscription','Entertainment','Fixed',1499,.99);
     if(rnd()<.03)add(d,'Order refund','ShopHub','Refund','Shopping','Refund',-Math.round(200+rnd()*1400),.9);
     if(rnd()<.02)add(d,'Card cashback','Credit Card','Cashback','Bills','Cashback',-Math.round(50+rnd()*250),.95)}
   return out;
